@@ -19,6 +19,8 @@
 - [setTimeout](16-set-timeout)
 - [setInterval](17-set-interval)
 - [walker](18-Walker)
+- [fireworks](19-fireworks)
+- [Ball OOP](20-ball-OOP)
 
 ## Projects
 - [Interactive Scene](scene)
